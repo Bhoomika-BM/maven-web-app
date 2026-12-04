@@ -8,7 +8,7 @@
   
   <h3> Our Ofc Location : Ameerpet, Hyderbad </h3>
 <p> THANKS FOR CHOOSING DevSecOps with AWS &&&&& AI !!!!!</p>
-<marquee>learn here and learn anywhere!!!!!!!!!! </marquee>
+<marquee>learn here and learn anywhere!!!! </marquee>
 
 
 </body>
